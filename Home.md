@@ -2,3 +2,5 @@
 
 - [gitoxide](https://github.com/Byron/gitoxide) ([config](https://github.com/Byron/gitoxide/blob/main/_typos.toml))
 - [fzf](https://github.com/junegunn/fzf) ([config](https://github.com/junegunn/fzf/blob/master/typos.toml))
+- [greptimedb](https://github.com/GreptimeTeam/greptimedb) ([config](https://github.com/GreptimeTeam/greptimedb/blob/develop/typos.toml))
+- [logseq](https://github.com/logseq/logseq/) ([config](https://github.com/logseq/logseq/blob/master/typos.toml))
