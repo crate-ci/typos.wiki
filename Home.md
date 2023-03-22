@@ -6,3 +6,4 @@
 - [logseq](https://github.com/logseq/logseq/) ([config](https://github.com/logseq/logseq/blob/master/typos.toml))
 - [AstroNvim](https://github.com/AstroNvim/AstroNvim) ([config](https://github.com/AstroNvim/AstroNvim/blob/main/.typos.toml))
 - [nushell](https://github.com/nushell/nushell) ([config](https://github.com/nushell/nushell))
+- [FreshRSS](https://github.com/FreshRSS/FreshRSS) ([config](https://github.com/FreshRSS/FreshRSS/blob/edge/.typos.toml))
