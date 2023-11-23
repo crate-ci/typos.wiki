@@ -7,3 +7,4 @@
 - [AstroNvim](https://github.com/AstroNvim/AstroNvim) ([config](https://github.com/AstroNvim/AstroNvim/blob/main/.typos.toml))
 - [nushell](https://github.com/nushell/nushell) ([config](https://github.com/nushell/nushell))
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS) ([config](https://github.com/FreshRSS/FreshRSS/blob/edge/.typos.toml))
+- [julia lang](https://github.com/JuliaLang/julia/tree/master) ([config](https://github.com/JuliaLang/julia/blob/master/typos.toml))
