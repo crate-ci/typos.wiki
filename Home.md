@@ -8,3 +8,4 @@
 - [julia lang](https://github.com/JuliaLang/julia/tree/master) ([config](https://github.com/JuliaLang/julia/blob/master/typos.toml))
 - [logseq](https://github.com/logseq/logseq/) ([config](https://github.com/logseq/logseq/blob/master/typos.toml))
 - [nushell](https://github.com/nushell/nushell) ([config](https://github.com/nushell/nushell/blob/main/.github/.typos.toml))
+- [ruff](https://github.com/astral-sh/ruff) ([config](https://github.com/astral-sh/ruff/blob/main/_typos.toml))
