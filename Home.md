@@ -2,6 +2,7 @@
 
 - [AstroNvim](https://github.com/AstroNvim/AstroNvim) ([config](https://github.com/AstroNvim/AstroNvim/blob/main/.typos.toml))
 - [cargo-release](https://github.com/crate-ci/cargo-release)
+- [clap](https://github.com/clap-rs/clap/) ([config](https://github.com/clap-rs/clap/blob/master/typos.toml))
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS) ([config](https://github.com/FreshRSS/FreshRSS/blob/edge/.typos.toml))
 - [fzf](https://github.com/junegunn/fzf) ([config](https://github.com/junegunn/fzf/blob/master/typos.toml))
 - [gitoxide](https://github.com/Byron/gitoxide) ([config](https://github.com/Byron/gitoxide/blob/main/_typos.toml))
