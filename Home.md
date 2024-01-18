@@ -1,7 +1,7 @@
 # Projects Using Typos
 
 - [AstroNvim](https://github.com/AstroNvim/AstroNvim) ([config](https://github.com/AstroNvim/AstroNvim/blob/main/.typos.toml))
-- [Boulder (Let's Encrypt)](https://github.com/letsencrypt/boulder/tree/main) ([config](https://github.com/letsencrypt/boulder/blob/main/.typos.toml))
+- [boulder (Let's Encrypt)](https://github.com/letsencrypt/boulder/tree/main) ([config](https://github.com/letsencrypt/boulder/blob/main/.typos.toml))
 - [cargo-release](https://github.com/crate-ci/cargo-release)
 - [clap](https://github.com/clap-rs/clap/) ([config](https://github.com/clap-rs/clap/blob/master/typos.toml))
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS) ([config](https://github.com/FreshRSS/FreshRSS/blob/edge/.typos.toml))
