@@ -12,5 +12,6 @@
 - [logseq](https://github.com/logseq/logseq/) ([config](https://github.com/logseq/logseq/blob/master/typos.toml))
 - [nushell](https://github.com/nushell/nushell) ([config](https://github.com/nushell/nushell/blob/main/.github/.typos.toml))
 - [ruff](https://github.com/astral-sh/ruff) ([config](https://github.com/astral-sh/ruff/blob/main/_typos.toml))
+- [zed](https://zed.dev/) ([config](https://github.com/zed-industries/zed/blob/main/typos.toml))
 
 For more, see [Github Search](https://github.com/search?q=language%3ATOML+path%3Atypos.toml&type=code)
